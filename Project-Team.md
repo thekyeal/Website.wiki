@@ -1,7 +1,7 @@
 ## Team Members
 Kyeal Lawrence - **Project Lead**
 
-Email: kyeal.lwarence@my.uwi.edu
+Email: kyeal.lawrence@my.uwi.edu
   
 ID: 816009808
 
