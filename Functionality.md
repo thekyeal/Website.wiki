@@ -2,7 +2,7 @@
 
 **Subscribers**
 
-This users can subscribe to be able to get updates about latest posts and convention postings.
+This users can subscribe to be able to get updates about latest posts and convention postings. They can also comment on posts and read reviews about different products.
 
 ***
 
