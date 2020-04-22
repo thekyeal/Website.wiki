@@ -8,7 +8,7 @@ The overall design of this website was from a WordPress template however, parts 
 
 **Hover States:** Hover effects on the Sign Up and Login buttons
 
-![design](https://user-images.githubusercontent.com/49000387/79943242-65d85c00-8436-11ea-9ae8-567cdeaf9775.gif)
+![des1](https://user-images.githubusercontent.com/49000387/79944757-5c50f300-843a-11ea-8aec-091153f46555.gif)
 
 
 ***
