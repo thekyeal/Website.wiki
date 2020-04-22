@@ -13,5 +13,6 @@ The overall design of this website was from a WordPress template however, parts 
 
 ***
 
-### Website Responsiveness 
-This website 
+### Website Mobile Responsiveness 
+
+![mobile](https://user-images.githubusercontent.com/49000387/79943409-ce273d80-8436-11ea-8aaf-46312edd85f1.gif)
