@@ -1,6 +1,6 @@
 ## KTech Technologies for Dummies Design
 
-The overall design of this website was from a WordPress template however, parts of the theme was customized.
+The overall design of this website was from a WordPress template [see here](https://themezhut.com/themes/bam/) however, parts of the theme were customized.
 
 **Colours:** Orange, White and Black
 
